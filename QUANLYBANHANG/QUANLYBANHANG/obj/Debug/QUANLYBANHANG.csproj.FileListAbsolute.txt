@@ -1,0 +1,118 @@
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.csproj.AssemblyReference.cache
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.csproj.CoreCompileInputs.cache
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.dll.config
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.pdb
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.exe
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.exe.config
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.rsp
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.exe
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.exe.config
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.rsp
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.AppContext.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Collections.Immutable.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Console.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Globalization.Calendars.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.Compression.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.FileSystem.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Net.Http.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Net.Sockets.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Reflection.Metadata.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.ValueTuple.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XPath.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.exe
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.exe.config
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.rsp
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\VBCSCompiler.exe
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\VBCSCompiler.exe.config
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBA.909FD013.Up2Date
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.dll
+D:\TH WebNC\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.pdb
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.dll.config
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\QUANLYBANHANG.pdb
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.exe
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.exe.config
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csc.rsp
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.exe
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.exe.config
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\csi.rsp
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Managed.Core.targets
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.AppContext.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Collections.Immutable.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Console.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Globalization.Calendars.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.Compression.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.FileSystem.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Net.Http.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Net.Sockets.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Reflection.Metadata.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.ValueTuple.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XmlDocument.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XPath.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.exe
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.exe.config
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\vbc.rsp
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\VBCSCompiler.exe
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\roslyn\VBCSCompiler.exe.config
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.csproj.AssemblyReference.cache
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.csproj.CoreCompileInputs.cache
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBA.909FD013.Up2Date
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.dll
+D:\WebBanHang\QUANLYBANHANG\QUANLYBANHANG\obj\Debug\QUANLYBANHANG.pdb
